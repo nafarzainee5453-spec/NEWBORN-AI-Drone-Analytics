@@ -1,0 +1,7 @@
+﻿complaint_category,matched_review_count,priority,recommended_action
+Delivery and Authenticity,3,High,"Review seller verification, product authenticity checks and delivery processes. Investigate missing-item and suspected counterfeit reports."
+Camera Problems,2,High,"Introduce additional camera and gimbal quality-control checks before product dispatch. Test camera operation, image capture and video recording."
+Customer Support,2,High,"Improve customer support response times, provide clearer troubleshooting guidance and review refund and return communication procedures."
+Accessories and Bundle Quality,1,Medium,"Introduce quality checks for bundled accessories. Evaluate headset comfort, fit, durability and compatibility before including accessories in product packages."
+Instructions and Usability,1,Medium,"Improve product manuals with clear setup instructions, illustrations and troubleshooting steps. Provide short installation and operation tutorials."
+Flight and Control Problems,1,Critical,"Review flight-control reliability. Strengthen pre-delivery flight testing, GPS checks and control-system diagnostics. Investigate reported incidents before identifying root causes."

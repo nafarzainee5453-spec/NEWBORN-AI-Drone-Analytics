@@ -1,0 +1,4 @@
+sentiment,review_count,average_rating,percentage
+Negative,5,1.2,7.58
+Neutral,3,3.0,4.55
+Positive,58,4.948275862068965,87.88

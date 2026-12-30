@@ -1,0 +1,27 @@
+
+from pathlib import Path
+import pandas as pd
+
+BASE_DIR = Path(__file__).parent
+DATA_DIR = BASE_DIR / "dji_analysis"
+
+files = [
+    "dji_sentiment_summary.csv",
+    "dji_complaint_analysis.csv",
+    "dji_improvement_recommendations.csv",
+    "dji_product_review_summary.csv",
+    "dji_negative_reviews.csv",
+    "monthly_review_trends.csv"
+]
+
+print("\nNEWBORN AI - CSV VALIDATION RESULTS")
+print("-" * 50)
+
+for filename in files:
+    path = DATA_DIR / filename
+
+    if path.exists():
+        df = pd.read_csv(path)
+        print(f"{filename}: {df.shape}")
+    else:
+        print(f"{filename}: FILE NOT FOUND")

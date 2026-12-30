@@ -1,0 +1,42 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large original datasets
+amazon2023/
+cleaned_data/
+data/raw/
+data/processed/
+
+# Ignore dashboard data except required CSV files
+dji_analysis/*
+!dji_analysis/dji_sentiment_summary.csv
+!dji_analysis/dji_complaint_analysis.csv
+!dji_analysis/dji_improvement_recommendations.csv
+!dji_analysis/dji_product_review_summary.csv
+!dji_analysis/dji_negative_reviews.csv
+!dji_analysis/monthly_review_trends.csv
+
+# Ignore model files by default
+*.pkl
+*.joblib
+
+# Ignore results except the two dashboard models
+results/*
+!results/binary_model.pkl
+!results/severity_svm_model.pkl
+
+# Temporary files
+*.log
